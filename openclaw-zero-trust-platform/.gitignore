@@ -1,0 +1,9 @@
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+.vault-token
+__pycache__/
+.pytest_cache/
+.DS_Store
